@@ -1,0 +1,8 @@
+site_name: Mi practica con MkDocs
+
+nav: 
+  - Inicio: index.md
+  - Acerca de: about.md
+
+theme:
+  name: material
